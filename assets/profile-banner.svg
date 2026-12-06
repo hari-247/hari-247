@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="title desc">
+  <title id="title">Hariharasudhan Subramanian</title>
+  <desc id="desc">A dark indigo banner with a cream wordmark and a mint, lavender, and coral route pattern.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#15162e"/>
+      <stop offset="1" stop-color="#20234b"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#afb7ff" opacity=".24"/>
+    </pattern>
+    <clipPath id="frame"><rect width="960" height="300" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="300" fill="url(#background)"/>
+    <rect x="638" width="322" height="300" fill="url(#dots)"/>
+    <path d="M638 26v248" stroke="#44496e" stroke-dasharray="2 7"/>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+      <path d="M690 74h55l82 82h90" stroke="#bcb0ff"/>
+      <path d="M690 230h44l80-80V70h103" stroke="#9ce9cf"/>
+      <path d="M690 154h39l68 68h120" stroke="#ffb4a1"/>
+    </g>
+    <g fill="#1c2043" stroke-width="3">
+      <circle cx="690" cy="74" r="7" stroke="#bcb0ff"/>
+      <circle cx="917" cy="156" r="7" stroke="#bcb0ff"/>
+      <circle cx="690" cy="230" r="7" stroke="#9ce9cf"/>
+      <circle cx="917" cy="70" r="7" stroke="#9ce9cf"/>
+      <circle cx="690" cy="154" r="7" stroke="#ffb4a1"/>
+      <circle cx="917" cy="222" r="7" stroke="#ffb4a1"/>
+    </g>
+    <circle cx="814" cy="143" r="9" fill="#1c2043" stroke="#faf7ed" stroke-width="3"/>
+    <text x="52" y="62" fill="#9ce9cf" font-family="Menlo, Consolas, monospace" font-size="22" letter-spacing="2">@hari-247</text>
+    <g fill="#faf7ed" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="-1">
+      <text x="49" y="136" font-size="66">Hariharasudhan</text>
+      <text x="49" y="202" font-size="66">Subramanian</text>
+    </g>
+    <text x="52" y="255" fill="#d8dcf7" font-family="Menlo, Consolas, monospace" font-size="21">Small models / Local AI / Dev tools</text>
+  </g>
+  <rect x=".5" y=".5" width="959" height="299" rx="23.5" fill="none" stroke="#737ab3" stroke-opacity=".65"/>
+</svg>
