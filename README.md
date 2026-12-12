@@ -1,19 +1,5 @@
 # Hariharasudhan Subramanian
 
-```text
-+-------------------------------+
-| o o o   hari-247              |
-+-------------------------------+
-|                               |
-|  H   H    A    RRRR   III     |
-|  H   H   A A   R   R   I      |
-|  HHHHH  AAAAA  RRRR    I      |
-|  H   H  A   A  R  R    I      |
-|  H   H  A   A  R   R  III     |
-|                               |
-+-------------------------------+
-```
-
 I work on applied machine learning and the systems that run it. I’m interested in small language models, retrieval and evaluation, and what it takes to serve models locally.
 
 ## Tools
