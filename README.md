@@ -1,5 +1,7 @@
 # I 'm  Hariharasudhan Subramanian 👋
 
+![Profile banner](assets/profile-banner.webp)
+
 I work on applied machine learning and the systems that run it. I’m interested in small language models, retrieval and evaluation, and what it takes to serve models locally.
 
 ## Tools
