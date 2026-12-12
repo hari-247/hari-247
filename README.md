@@ -1,7 +1,15 @@
-<p align="center">
-  <img src="./assets/block-brawl.gif" width="100%" alt="Block Brawl pixel animation. A crowned boar and a teal-clad fox trade sword strikes in a lava arena.">
-</p>
+# Hi, I’m Hariharasudhan 👋
 
-<p align="center">
-  <a href="https://github.com/hari-247?tab=repositories"><strong>OPEN INVENTORY ▸</strong></a>
-</p>
+I build local AI tools and evaluate small models.
+
+## GitHub activity
+
+| Stats | Contribution streak |
+| --- | --- |
+| ![GitHub stats for Hariharasudhan](https://github-readme-stats.vercel.app/api?username=hari-247&show_icons=true&theme=dracula) | ![GitHub contribution streak for Hariharasudhan](https://streak-stats.demolab.com/?user=hari-247&theme=dracula) |
+
+## GitHub trophies
+
+![GitHub profile trophies for Hariharasudhan](https://github-profile-trophy.vercel.app/?username=hari-247&theme=discord)
+
+[View contributions](https://github.com/hari-247#contribution-activity) · [Browse repositories](https://github.com/hari-247?tab=repositories)
