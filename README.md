@@ -18,11 +18,9 @@ I work on applied machine learning and the systems that run it. I’m interested
 
 ## Tools
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-C83B22?style=flat-square&logo=pytorch&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-00796B?style=flat-square&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-1768AC?style=flat-square&logo=docker&logoColor=white)
-![MLX](https://img.shields.io/badge/MLX-3A3A42?style=flat-square&logo=apple&logoColor=white)
+[![Python, PyTorch, FastAPI, Docker, and Apple MLX](https://skillicons.dev/icons?i=py,pytorch,fastapi,docker,apple)](https://skillicons.dev)
+
+Python · PyTorch · FastAPI · Docker · MLX
 
 ## GitHub trophies
 
