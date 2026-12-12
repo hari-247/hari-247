@@ -6,9 +6,9 @@ I work on applied machine learning and the systems that run it. I’m interested
 
 ## Tools
 
-[![Python, PyTorch, FastAPI, Docker, and Apple MLX](https://skillicons.dev/icons?i=py,pytorch,fastapi,docker,apple)](https://skillicons.dev)
+[![Python, PyTorch, FastAPI, Docker, Apple MLX, PostgreSQL, and MongoDB](https://skillicons.dev/icons?i=py,pytorch,fastapi,docker,apple,postgres,mongodb)](https://skillicons.dev)
 
-Python · PyTorch · FastAPI · Docker · MLX
+Python · PyTorch · FastAPI · Docker · MLX · PostgreSQL · MongoDB
 
 ## GitHub trophies
 
